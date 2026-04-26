@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Rajdhani", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Share Tech Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-jarvis-bg: #0A0C10;
+  --color-jarvis-panel: #0D1117;
+  --color-jarvis-orange: #FF7B00;
+  --color-jarvis-amber: #FF5500;
+  --color-jarvis-cyan: #00E5FF;
+  --color-jarvis-text: #E4E8EC;
+  --color-jarvis-muted: #4A5568;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  background-color: #0A0C10;
+  color: #E4E8EC;
+  font-family: 'Rajdhani', sans-serif;
+  overflow: hidden;
+  height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 123, 0, 0.3);
+  border-radius: 2px;
+}
+
+input[type="range"] {
+  accent-color: #FF7B00;
+}
